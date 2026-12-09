@@ -6,9 +6,9 @@ A PowerShell script that records a Windows PC's basic hardware details.
 Model, OS, CPU, RAM, and disk type, size and health.
 
 ## How to run
+```powershell
 powershell -ExecutionPolicy Bypass -File .\Get-HardwareReport.ps1
-
-The report is saved as hardware-report.txt.
+```
 
 ## Sample output
 The included report uses dummy data to avoid publishing real device details.
